@@ -1,0 +1,107 @@
+# ==============================================
+# 操作系统与编辑器通用忽略
+# ==============================================
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.old
+
+# 编辑器/IDE配置
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+.trae/
+# ==============================================
+# 前端（Vue 3 + Vite）专属忽略
+# ==============================================
+# 依赖包
+frontend/node_modules/
+
+# 构建产物
+frontend/dist/
+frontend/build/
+
+# 缓存与日志
+frontend/.npm
+frontend/.eslintcache
+frontend/.pnpm-store
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Vite缓存
+frontend/.vite/
+
+# 环境变量（含高德地图Key、API地址等敏感信息）
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+# 保留示例文件
+!frontend/.env.example
+
+# ==============================================
+# 后端（Django + Python）专属忽略
+# ==============================================
+# Python编译文件
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.so
+
+# 虚拟环境
+backend/venv/
+backend/env/
+backend/heritage_env/
+backend/.venv/
+
+# Django核心忽略
+backend/db.sqlite3
+backend/db.sqlite3-journal
+backend/static/
+backend/staticfiles/
+backend/media/
+backend/local_settings.py
+backend/django_debug.log
+
+# 敏感配置（含阿里云OSS Key、数据库密码等）
+backend/settings_local.py
+backend/*.ini
+backend/*.conf
+# 保留示例文件
+!backend/*.conf.example
+
+# 依赖清单
+backend/requirements.txt
+
+# ==============================================
+# 项目全局敏感与临时文件
+# ==============================================
+# 敏感信息文件
+*.pem
+*.key
+access_key.txt
+*.env
+
+# 日志与临时目录
+logs/
+tmp/
+temp/
+
+
+# 测试与覆盖率报告
+coverage/
+htmlcov/
+.pytest_cache/
+.coverage
+.coverage.*
